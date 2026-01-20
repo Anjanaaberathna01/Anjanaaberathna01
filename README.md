@@ -40,10 +40,11 @@
 
 | 🧩 Project | 💡 Description | 🧠 Tech Stack |
 |:--|:--|:--|
-| [**Bean & Bloom ☕**](https://github.com/<your-username>/bean-and-bloom) | Web-based coffee shop management platform. | React, Node.js, MySQL |
+| [**Bean & Bloom ☕**](https://github.com/Anjanaaberathna01/bean-bloom) | Web-based coffee shop management platform. | HTML, Js, CSS, MySQL |
 | [**Tyre Management System 🛞**](https://github.com/Anjanaaberathna01/tiremanage) | Fleet & tyre tracking with reports and analytics. | Laravel, PHP, MySQL |
 | [**Beacon Villa 🔐**](https://github.com/Anjanaaberathna01/Beacon_villa) | Hands-on cryptography lab exploring hash functions. | Laravel, PHP, MySQL |
-| [**Digital Forensics Toolkit 🕵️**](https://github.com/<your-username>/forensics-tools) | Analyze digital evidence and metadata efficiently. | Python, Flask |
+| [**SpasilaLahanPetani 🕵️**](https://github.com/Anjanaaberathna01/agri-system) | Web-based E-commerce site for agriculture. | Laravel, PHP, MySQL |
+| [**Tomato Ditector 🔐**](https://github.com/Anjanaaberathna01/TomatoRipenessProject) | AI-Powered tomato disease detection & Ripeness assessment system. | Laravel, Python, MySQL |
 
 > 💼 *See all my work → [github.com/Anjanaaberathna01?tab=repositories](https://github.com/Anjanaaberathna01?tab=repositories)*
 
