@@ -1,6 +1,6 @@
 <!-- Banner -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8e2de2,100:4a00e0&height=230&section=header&text=Hey%20There!%20I'm%20Anjana%20Aberathna%20👋&fontSize=35&fontColor=ffffff&fontAlignY=40"/>
-<h3 align="center">🤖 AI Engineer &nbsp;|&nbsp; 💻 Software Developer &nbsp;|&nbsp; 🎓 CS Undergraduate</h3>
+<h3 align="center">🤖 AI Engineer &nbsp;|&nbsp; 💻 Software Developer &nbsp;|&nbsp; 🎓 CS graduate</h3>
  
 <p align="center">
   Working with AI, machine learning and software development,<br/>
