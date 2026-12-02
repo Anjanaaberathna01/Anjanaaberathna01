@@ -73,7 +73,6 @@
 | [**✂️ Carfty Kids**](https://github.com/Anjanaaberathna01/paper_art) | Detects 12 craft materials from camera images and suggests matching crafts with checklists and video guides. | `Python` `Flutter` `Firebase` `OpenCV` |
 | [**🖐️ AI Gesture Recognition**](https://github.com/Anjanaaberathna01/AI_Gesture_Command_System) | Hands-free computer control: mouse, scrolling, volume, browser and window management. | `Python` `OpenCV` `MediaPipe` |
 | [**🚗 DriveGuard AI**](https://github.com/Anjanaaberathna01/Safe_Eye) | Dual-model system that detects driver fatigue via webcam and triggers instant safety alerts. | `Python` `OpenCV` `Streamlit` `TensorFlow` |
-| [**🍅 Tomato Ditector**](https://github.com/Anjanaaberathna01/TomatoRipenessProject) | Tomato disease detection and ripeness assessment system. | `Laravel` `Python` `MySQL` |
  
 ### 💻 Software Development
  
